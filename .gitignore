@@ -4,6 +4,7 @@ patch.txt
 exit_statuses*.yaml
 preds.json
 *.traj.json
+!tests/test_data/*.traj.json
 .env
 traj.json
 .claude/**
