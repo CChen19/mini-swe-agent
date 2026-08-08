@@ -29,7 +29,7 @@ Agent（控制流） × Model（调 LM + 解析 action） × Environment（执�
 ## 推荐阅读顺序（文件清单）
 
 ```text
-1. README.md + AGENTS.md
+1. README.upstream.md + AGENTS.md   ← 上游项目怎么自我介绍
 2. docs/advanced/control_flow.md
 3. agents/default.py          ← 心脏
 4. exceptions.py
@@ -42,8 +42,10 @@ Agent（控制流） × Model（调 LM + 解析 action） × Environment（执�
 11. docs/advanced/cookbook.md
 ```
 
+仓库入口是根目录 [`README.md`](README.md)（学习版）；上游原 README 在 [`README.upstream.md`](README.upstream.md)。
+
 ## 怎么用这些笔记
 
 1. 按 Phase 顺序读；每阶段先看「先读这些文件」，再跟端到端链路。
 2. 勾掉验收清单再进下一阶段。
-3. 官方 `docs/` 是项目文档站；本目录 `learning/` 是个人学习笔记，不进 MkDocs 导航。
+3. 官方 `docs/` 是项目文档站；`learning/` 是个人学习笔记，不进 MkDocs 导航。

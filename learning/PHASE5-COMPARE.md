@@ -70,7 +70,7 @@ SWE-agent / mini 更像已经装好的编程机器人：默认就能干活，只
 
 | 顺序 | 材料 | 看什么 |
 |------|------|--------|
-| 1 | 本仓库 README「More motivation」折叠段 | 官方自己怎么论证极简 |
+| 1 | [`README.upstream.md`](../README.upstream.md)「More motivation」折叠段 | 官方自己怎么论证极简 |
 | 2 | `run/benchmarks/swebench.py`（浏览） | harness：数据集、并行、落盘、与 Agent 的边界 |
 | 3 | `config/benchmarks/swebench.yaml` | 评测专用 prompt |
 | 4 | 完整 SWE-agent 文档中的 tools / history / agent-computer interface | 更重的 coding agent 长什么样 |
